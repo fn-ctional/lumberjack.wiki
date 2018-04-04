@@ -34,6 +34,7 @@ _Maximum size of downloaded CSV files._
 `email-password: `
 
 ### testdatabase.properties
+`This is only necessary if you are running the unit and integration tests. For maximum performance, it is suggested that this runs locally.`
 `database-ip: `
 `database-port: `
 `database-name: `
