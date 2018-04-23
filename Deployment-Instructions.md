@@ -1,5 +1,6 @@
 You can download the packaged jar for the latest version [_here_](https://github.com/fn-ctional/lumberjack/releases). 
-Run the jar in the same directory as the config directory with:
+Place the jar in the same directory as a "config"(see below) directory. 
+Run the jar with:
 ```
 java -jar <dowloadname> 
 ```
