@@ -18,3 +18,4 @@ Requirements:
 * [What are Groups and Rules?](https://github.com/fn-ctional/lumberjack/wiki/Rules,-User-Groups-and-Permissions)
 * [Editing](https://github.com/fn-ctional/lumberjack/wiki/Editing)
 * [Deleting](https://github.com/fn-ctional/lumberjack/wiki/Deleting)
+* [Incidents](https://github.com/fn-ctional/lumberjack/wiki/Incidents)
