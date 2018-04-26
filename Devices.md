@@ -1,7 +1,7 @@
 ## Device Attributes
 
 * **Scan Value** - The (ideally unique) RFID tag scan value,
-* **Type** - Can be anything, good for identifying devices. Examples include `laptop`, `arduino-no.12`, etc,
+* **Type** - Can be anything, good for identifying devices. Examples include `laptop`, `phone`, `arduino-no.12`, etc,
 * **Available?** - Whether the device is allowed to be taken out by users of the system (different from Currently Assigned),
 * **Currently Assigned** - Whether the device is currently assigned to a user,
 * **Rule ID** - The [rule](https://github.com/fn-ctional/lumberjack/wiki/Rules,-User-Groups-and-Permissions) that the device belongs to.
