@@ -7,7 +7,7 @@ You can download the latest source code for the Raspberry Pi scanner [here](http
 
 ## Building
 
-Executing `make` in the root of the project will compile the program and place it in `./bin/scan`.
+Executing `make` in the root of the project will compile the program and place the executable in `./bin/scan`.
 
 ## Configuration
 
