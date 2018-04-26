@@ -1,6 +1,6 @@
 You must provide a configuration directory in the same directory as where you run the application. It must contain the following properties files with the following specified fields:
 
-A configuration directory with default values included can be downloaded _here_.
+A configuration directory with default values included can be downloaded along with the release.
 
 ### application.properties
 `server.port: 8443`
