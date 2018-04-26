@@ -8,14 +8,14 @@
 
 ## Viewing Devices
 
-To see all devices, click on the `All Devices` button on the sidebar. From there you can click on the `ID` of a device to view them in more detail.
+To see all devices, click on the `All Devices` button on the sidebar. From there you can click on the `ID` of a device to view it in more detail.
 
 ## View a Single Device
 
-You can view a single device by either clicking on their ID from anywhere around the site, searching for the device by their ID, or navigating to `/device/id` if you know the ID. (Replace id with the device's ID).
+You can view a single device by either clicking on its ID from anywhere around the site, searching for the device by its ID, or navigating to `/device/id` if you know the ID. (Replace id with the device's ID).
 
 On the device's page, you can see:
-*  Their information,
+*  Its information,
 *  The user that currently has the device (if it is currently assigned),
 *  The assignment history of the device.
 
