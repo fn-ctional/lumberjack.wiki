@@ -1,5 +1,3 @@
-# Registration & Login
-
 ## First Time Registration
 
 When you run lumberjack for the first time, there are no administrators/users registered. Usually, an email address must be added to the list of Permitted Email addresses before a account can be created, however the first user to register is let in without this check.
