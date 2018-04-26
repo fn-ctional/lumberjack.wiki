@@ -15,7 +15,7 @@ To see all users, click on the `All Users` button on the sidebar. From there you
 You can view a single user by either clicking on their ID from anywhere around the site, searching for the user by their ID, or navigating to `/user/id` if you know their ID. (Replace id with the user's ID).
 
 On the user's page, you can see:
-*  Their information (username, id, card scan value, number of devices removed, device removal limit, whether they can remove devices currently, and their user group),
+*  Their information,
 *  The devices that are currently assigned to them (if any),
 *  The assignment history of the user.
 
