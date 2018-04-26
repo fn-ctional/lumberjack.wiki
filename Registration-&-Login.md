@@ -16,10 +16,10 @@ To register, click the Register button in the top right hand corner of the page,
 
 You will be sent an email with a URL to activate your account. Click this link or paste it into your browser's address bar. Once activated, you will be able to sign into your new account (click Login or navigate to `/login`).
 
-# Login
+## Login
 
 To login, enter the email address and password that you registered with.
 
-## Forgotten Password
+### Forgotten Password
 
 If you have forgotten your password, click the `Forgotten Password?` link on the login page. Enter your email address, and then follow the link in the Change Password email you have been sent. You will be prompted to enter a new password. Once you have entered your new password, press submit and login with your new credentials.
