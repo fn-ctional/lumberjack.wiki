@@ -1,5 +1,7 @@
+* [Dashboard](https://github.com/fn-ctional/lumberjack/wiki/Dashboard)
 * [Registering and Logging In](https://github.com/fn-ctional/lumberjack/wiki/Registration-&-Login)
 * [Adding Users, Devices, Groups and Rules](https://github.com/fn-ctional/lumberjack/wiki/Add)
+* [CSV Uploading & Downloading](https://github.com/fn-ctional/lumberjack/wiki/CSV-Uploading-and-Downloading)
 * [Users](https://github.com/fn-ctional/lumberjack/wiki/Users)
 * [Devices](https://github.com/fn-ctional/lumberjack/wiki/Devices)
 * [Groups](https://github.com/fn-ctional/lumberjack/wiki/Groups)
